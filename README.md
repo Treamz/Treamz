@@ -105,6 +105,13 @@ Pet health archive — profiles, timeline, documents, reminders and AI-structure
 </tr>
 </table>
 
+### 🌙 [AskCycle](https://askcycle.com/)
+
+A private menstrual-cycle tracker that works inside Claude and ChatGPT through a hosted MCP server.
+
+[![Glama](https://img.shields.io/badge/Glama-MCP%20connector-7C3AED?style=flat-square&logo=glama&logoColor=white)](https://glama.ai/mcp/connectors/com.askcycle/ask-cycle)
+[![MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-listed-02569B?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Treamz%2Faskcycle)
+
 <div align="center">
 
 <sub>Also: <a href="https://github.com/Treamz/obfuscator"><b>obfuscator</b></a> — Dart source obfuscation service &nbsp;·&nbsp; <a href="https://github.com/Treamz?tab=repositories"><b>130+ public repos</b></a></sub>
